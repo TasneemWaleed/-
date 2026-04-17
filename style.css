@@ -1,4 +1,4 @@
-body {
+/*body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     background-color: #f4f7f6;
@@ -75,3 +75,218 @@ button {
 }
 
 .price { color: #27ae60; font-weight: bold; }
+
+/* --- Register Page Styles --- 
+.register-body {
+    background: linear-gradient(135deg, #f5af19, #f12711);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.register-card {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    margin: 20px;
+}
+
+.logo-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #f12711;
+    margin-bottom: 5px;
+}
+
+.form-group {
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+    font-size: 14px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+.btn-register {
+    width: 100%;
+    padding: 14px;
+    background: #f12711;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-register:hover {
+    background: #d1220e;
+    transform: translateY(-2px);
+}
+*/
+/* المتغيرات الأساسية للهوية البصرية */
+
+/* الألوان الجديدة: لافندر وموف وأزرق */
+:root {
+    --main-gradient: linear-gradient(135deg, #a29bfe, #6c5ce7, #0984e3);
+    --soft-lavender: #f3f0ff;
+    --deep-purple: #6c5ce7;
+    --accent-blue: #0984e3;
+    --text-color: #2d3436;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--soft-lavender);
+    color: var(--text-color);
+    direction: rtl;
+}
+
+/* الهيدر */
+header {
+    background: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.1);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: var(--deep-purple);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 0;
+}
+
+nav a { text-decoration: none; color: #555; font-weight: 600; }
+
+.btn-nav-register {
+    background: var(--main-gradient);
+    color: white !important;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+
+/* الهيرو سيكشن */
+.hero {
+    background: var(--main-gradient);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.search-box {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box input {
+    padding: 15px;
+    width: 350px;
+    border: none;
+    border-radius: 0 15px 15px 0;
+    outline: none;
+}
+
+.search-box button {
+    padding: 15px 30px;
+    background: #2d3436;
+    color: white;
+    border: none;
+    border-radius: 15px 0 0 15px;
+    cursor: pointer;
+}
+
+/* كروت الأدوات */
+.container { padding: 40px 8%; }
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.tool-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    border-bottom: 4px solid var(--deep-purple);
+}
+
+.tool-card:hover { transform: translateY(-5px); }
+.tool-card img { width: 100%; border-radius: 15px; }
+
+/* --- استايل صفحة الريجستر (التوسيط) --- */
+.register-page {
+    background: var(--main-gradient);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-card {
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.form-group { text-align: right; margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: bold; color: var(--deep-purple); }
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: var(--main-gradient);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
