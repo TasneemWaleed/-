@@ -1,10 +1,4 @@
 /*// بيانات تجريبية (Mock Data)
-const tools = [
-    { id: 1, name: "آلة حاسبة FX-991", category: "هندسة", price: "20 ج/يوم", img: "https://via.placeholder.com/150" },
-    { id: 2, name: "أدوات تشريح", category: "علوم/طب", price: "مجاني (مشاركة)", img: "https://via.placeholder.com/150" },
-    { id: 3, name: "مايكروميتر دقيق", category: "هندسة", price: "50 ج/يوم", img: "https://via.placeholder.com/150" },
-    { id: 4, name: "بالطو أبيض L", category: "معامل", price: "15 ج/يوم", img: "https://via.placeholder.com/150" }
-];
 
 function displayTools(toolsList) {
     const grid = document.getElementById('toolsGrid');
@@ -72,7 +66,7 @@ if(regForm) {
         
         // التحويل لصفحة الهوم بعد ثانية واحدة
         setTimeout(() => {
-            window.location.href = 'index.html';
+            window.location.href = 'dashboard.html';
         }, 1000);
     });
 }
